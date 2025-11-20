@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>snoopy is a the starlight</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div class="hero-badge">
+        <span>sponsored by github and vercel</span>
+      </div>
+      <div class="hero-title">
+        <span class="flame"></span>
+        <span>siats - the filter</span>
+        <span class="flame"></span>
+      </div>
+      <div class="hero-sub">powerd by alreyy.</div>
+      <p class="hero-text">ayoo buatt foto profilmu menjadi lebih menarik, dengan menggunakan filter di <strong>siats</strong>  !!, dengan banyak pilihan warna filter, ada juga warna di tema hari spesial, contohnya hari valentine dan hari natal, dan pride dayy !!</p>
+      <p class="hero-dog">snoopy is the starlight: website filter foto aesthetic dengan 20+ efek warna, semua editan berlangsung lokal di browser aman & super cute.</p>
+      <div class="tag-row">
+        <div class="tag-pill">#snoopyisathestarlight</div>
+        <div class="tag-pill">#infinitebeauty</div>
+      </div>
+      <p class="hero-text" style="margin-top: 14px">
+        semua editan yang terjadi <strong>langsung di browser</strong> foto kamu
+        nggak pernah dikirim ke server. aman buat spam selfie & bias line kamu
+      </p>
+    </header>
+
+    <!-- UPLOAD -->
+    <section class="card">
+      <div class="card-inner">
+        <div id="drop-area" class="drop-area">
+          <div class="upload-icon"></div>
+          <div class="drop-title">unggah fotomu di siniii</div>
+          <div class="drop-sub">
+            pencet emoji foto yaa !!, atau pencet tombol di bawah
+          </div>
+          <button id="choose-btn" class="btn btn-primary">
+            <span>pilih foto</span> <span></span>
+          </button>
+          <input
+            type="file"
+            id="file-input"
+            accept="image/jpeg,image/png,image/webp"
+            hidden
+          />
+          <p class="helper-text">
+            mendukung <span>JPEG, PNG, WebP</span> MAX
+            <span>25MB</span>
+          </p>
+          <p id="error" class="error-text" style="display: none">error kaaa</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDITOR -->
+    <section id="editor-section" class="card editor-hidden">
+      <div class="card-inner">
+        <div class="editor-grid">
+          <div>
+            <div class="section-label">
+              <span class="dot"></span>
+              <span>warna & event filters</span>
+            </div>
+            <div id="palettes" class="palettes"></div>
+            <p class="palettes-note">
+              ada mode daily, gaming, sampai event khusus:
+              natal, imlek, ramadan, hari ibu, hari ayah, valentine, dan lain-lain. tinggal klik. ()
+            </p>
+          </div>
+
+          <div>
+            <div class="preview-wrapper">
+              <div class="preview-inner">
+                <canvas id="canvas"></canvas>
+              </div>
+            </div>
+            <div class="controls-row">
+              <div class="controls-row-left">
+                <button id="download-btn" class="btn btn-primary">
+                  <span>unduh fotomu</span>
+                </button>
+              </div>
+              <div class="controls-row-right">
+                <button id="reupload-btn" class="btn btn-ghost">
+                  ganti foto yang mau di unggah
+                </button>
+                <span class="hint-chip">
+                  <span></span>
+                  <span>wr: pakai foto square / close-up biar efeknya makin kelihatan cute.</span>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        all processing happens locally in your browser. your photos never leave
+        your device.
+      </div>
+      <strong>snoopy is a the starlight</strong>
+    </footer>
+  </div>
+
+  <!-- Cookie banner -->
+  <div id="cookie-banner" class="cookie hidden">
+    <span class="cookie-icon"></span>
+    <span class="cookie-text">
+      kita pakai kukis lokal buat nyimpen preferensi efek & consent kamu.
+      bukan buat stalking, cuma biar pengalamanmu lebih comfy.
+    </span>
+    <button id="cookie-accept">sejutu</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
